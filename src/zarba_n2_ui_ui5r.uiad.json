@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "Carga mensual ARBA",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Padrón ARBA"
+  },
+  "ui5AppDetails": {
+    "appId": "padron.arba.n2"
+  },
+  "navigation": {
+    "targetMappingId": "ZARBA_N2_UI_UI5R_TM",
+    "semanticObject": "ZARBA_N2",
+    "action": "display",
+    "desktop": true
+  },
+  "tiles": [
+    {
+      "id": "ZARBA_N2_UI_UI5R_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Padrón ARBA",
+        "subtitle": "Carga mensual ARBA",
+        "icon": "sap-icon://money-bills"
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+@EndUserText.label: 'Padron ARBA N2 - Job Log Service'
+define service ZNFI_PA_JOBLOG_SRV {
+  expose ZNC_PA_JOBS          as Jobs;
+  expose ZNC_PA_JOBLOGENTRIES as JobLogEntries;
+  expose ZNC_PA_UPLOADCHUNKS  as UploadChunks;
+}
